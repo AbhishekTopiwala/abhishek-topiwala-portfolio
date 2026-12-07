@@ -2,6 +2,8 @@
 
 An immersive, interactive, single-page personal portfolio for **Abhishek Topiwala**, a Software QA Engineer focused on software quality, API validation, test automation, and AI-assisted testing.
 
+**Live Portfolio:** [https://abhishek-topiwala-portfolio.vercel.app/](https://abhishek-topiwala-portfolio.vercel.app/)
+
 ## Structure
 
 Everything lives on one continuous, scroll-driven page (`index.html`):
@@ -17,18 +19,14 @@ Everything lives on one continuous, scroll-driven page (`index.html`):
 9. **Contact** — LinkedIn, GitHub, email placeholder (to be replaced before publishing), and interactive message form preview.
 10. **Footer** — Minimal identity mark, social links, and back-to-top control.
 
-## Run locally
+## Live Website
 
-No build step is required. Serve the folder locally with Python:
+Visit the deployed portfolio directly at:
 
-```bash
-python -m http.server 8000
-```
+- **Production URL:** [https://abhishek-topiwala-portfolio.vercel.app/](https://abhishek-topiwala-portfolio.vercel.app/)
+- **Hosting:** Vercel (automatic deployment from `main` branch, zero build step required)
 
-Then open `http://localhost:8000`.
+## Optional Enhancements
 
-## Before publishing
-
-1. Add a real resume PDF at `assets/Abhishek-Topiwala-Resume.pdf`.
-2. Replace the placeholder email in `index.html` (`abhishek.topiwala@example.com`) with your real public contact address.
-3. Connect the `#contact-form` in `index.html` / `assets/script.js` to a live form endpoint (such as Formspree or Web3Forms).
+1. Replace the placeholder email in `index.html` (`abhishek.topiwala@example.com`) with your real public contact address.
+2. Connect the `#contact-form` in `index.html` / `assets/script.js` to a live form endpoint (such as Formspree or Web3Forms).
