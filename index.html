@@ -35,7 +35,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/styles.css?v=13">
+  <link rel="stylesheet" href="assets/styles.css?v=19">
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -44,6 +44,7 @@
       "@type": "Person",
       "name": "Abhishek Topiwala",
       "url": "https://abhishek-topiwala-portfolio.vercel.app/",
+      "email": "mailto:atopiwala01@gmail.com",
       "jobTitle": "Software Quality Engineer",
       "description": "Software QA Engineer focused on functional testing, API validation, Playwright automation, and AI-assisted testing.",
       "worksFor": {
@@ -216,9 +217,11 @@
             </div>
           </div>
 
-          <div class="stage-monogram-card" data-parallax="-0.12">
-            <div class="monogram-grid-bg" aria-hidden="true"></div>
-            <span class="monogram-glyph">AT</span>
+          <div class="stage-monogram-card has-photo" data-parallax="-0.12">
+            <picture>
+              <source srcset="assets/images/abhishek-portrait.webp" type="image/webp">
+              <img class="monogram-photo" src="assets/images/abhishek-portrait.jpg" alt="Abhishek Topiwala — Software Quality Engineer" width="1024" height="1024" loading="eager" decoding="async">
+            </picture>
             <div class="monogram-caption">
               <span>ABHISHEK TOPIWALA</span>
               <small>QA &amp; AUTOMATION</small>
@@ -423,88 +426,265 @@
 
         <div class="projects-toolbar reveal-fade">
           <div class="filters" role="group" aria-label="Filter projects by category">
-            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All Work <span class="count">5</span></button>
+            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All Work <span class="count">7</span></button>
             <button class="filter-btn" type="button" data-filter="professional" aria-pressed="false">Professional QA <span class="count">3</span></button>
-            <button class="filter-btn" type="button" data-filter="personal" aria-pressed="false">Personal Projects <span class="count">1</span></button>
+            <button class="filter-btn" type="button" data-filter="personal" aria-pressed="false">Personal Projects <span class="count">3</span></button>
             <button class="filter-btn" type="button" data-filter="automation" aria-pressed="false">Automation &amp; Learning <span class="count">1</span></button>
           </div>
-          <span class="mono projects-count-label" id="projects-count-label">SHOWING 5 PROJECTS</span>
+          <span class="mono projects-count-label" id="projects-count-label">SHOWING 7 PROJECTS</span>
         </div>
       </div>
 
       <!-- Large Responsive Editorial Showcase Grid -->
       <div class="container">
         <div class="projects-grid" id="projects-track">
-          <!-- Project 1: LiveU Nexus -->
-          <article class="showcase-card is-featured tilt-card reveal-scale" data-project-card data-category="professional" data-project="liveu-nexus" data-cursor="VIEW">
-            <div class="showcase-visual visual-nexus has-image">
-              <picture>
-                <source srcset="assets/images/liveu-nexus.webp" type="image/webp">
-                <img class="showcase-image" src="assets/images/liveu-nexus.jpg" alt="LiveU Nexus inputs and outputs streaming routing overview" width="1024" height="637" loading="lazy" decoding="async">
-              </picture>
+          <!-- Project 1: Broadcast Streaming & Routing Platform -->
+          <article class="showcase-card is-featured tilt-card reveal-scale" data-project-card data-category="professional" data-project="streaming-routing-qa" data-cursor="VIEW">
+            <div class="showcase-visual visual-diagram visual-streaming-routing" aria-hidden="true">
+              <svg class="diagram-svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="grid-routing" width="32" height="32" patternUnits="userSpaceOnUse">
+                    <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(127,154,255,0.08)" stroke-width="1"/>
+                  </pattern>
+                  <linearGradient id="glow-routing" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#0f172a"/>
+                    <stop offset="55%" stop-color="#111d3d"/>
+                    <stop offset="100%" stop-color="#0b1120"/>
+                  </linearGradient>
+                </defs>
+                <rect width="800" height="450" fill="url(#glow-routing)"/>
+                <rect width="800" height="450" fill="url(#grid-routing)"/>
+                <circle cx="620" cy="110" r="190" fill="rgba(43,82,232,0.18)"/>
+                <circle cx="180" cy="360" r="150" fill="rgba(94,199,150,0.10)"/>
+
+                <!-- Top telemetry header -->
+                <circle cx="44" cy="40" r="5" fill="#ef4444"/>
+                <circle cx="62" cy="40" r="5" fill="#f59e0b"/>
+                <circle cx="80" cy="40" r="5" fill="#5ec796"/>
+                <text x="108" y="45" fill="#98a3b8" font-family="DM Mono, monospace" font-size="13" letter-spacing="1.6">STREAM ROUTING // QA VERIFICATION</text>
+                <rect x="614" y="25" width="150" height="28" rx="14" fill="rgba(94,199,150,0.14)" stroke="rgba(94,199,150,0.45)"/>
+                <circle cx="634" cy="39" r="4" fill="#5ec796"/>
+                <text x="698" y="43" text-anchor="middle" fill="#5ec796" font-family="DM Mono, monospace" font-size="11" font-weight="600">E2E + API PASS</text>
+
+                <!-- Left Input Channels -->
+                <rect x="44" y="92" width="196" height="74" rx="12" fill="rgba(22,32,58,0.92)" stroke="rgba(127,154,255,0.42)"/>
+                <text x="64" y="119" fill="#7f9aff" font-family="DM Mono, monospace" font-size="11">INPUT 01 · SDI</text>
+                <text x="64" y="145" fill="#eef1f7" font-family="Manrope, sans-serif" font-size="16" font-weight="700">Live Studio Feed</text>
+
+                <rect x="44" y="188" width="196" height="74" rx="12" fill="rgba(22,32,58,0.92)" stroke="rgba(127,154,255,0.42)"/>
+                <text x="64" y="215" fill="#7f9aff" font-family="DM Mono, monospace" font-size="11">INPUT 02 · SRT</text>
+                <text x="64" y="241" fill="#eef1f7" font-family="Manrope, sans-serif" font-size="16" font-weight="700">IP Stream Ingest</text>
+
+                <rect x="44" y="284" width="196" height="74" rx="12" fill="rgba(22,32,58,0.92)" stroke="rgba(127,154,255,0.42)"/>
+                <text x="64" y="311" fill="#7f9aff" font-family="DM Mono, monospace" font-size="11">INPUT 03 · CLOUD</text>
+                <text x="64" y="337" fill="#eef1f7" font-family="Manrope, sans-serif" font-size="16" font-weight="700">Failover Source</text>
+
+                <!-- Center Routing Engine -->
+                <rect x="304" y="114" width="192" height="222" rx="18" fill="#172448" stroke="#7f9aff" stroke-width="1.8"/>
+                <text x="400" y="154" text-anchor="middle" fill="#98a3b8" font-family="DM Mono, monospace" font-size="11" letter-spacing="1.2">SIGNAL MATRIX</text>
+                <text x="400" y="192" text-anchor="middle" fill="#ffffff" font-family="Manrope, sans-serif" font-size="22" font-weight="800">Routing</text>
+                <text x="400" y="218" text-anchor="middle" fill="#ffffff" font-family="Manrope, sans-serif" font-size="22" font-weight="800">Control</text>
+                <!-- Signal waveform bars -->
+                <rect x="348" y="246" width="8" height="20" rx="4" fill="#5ec796"/>
+                <rect x="364" y="236" width="8" height="30" rx="4" fill="#7f9aff"/>
+                <rect x="380" y="242" width="8" height="24" rx="4" fill="#5ec796"/>
+                <rect x="396" y="232" width="8" height="34" rx="4" fill="#7f9aff"/>
+                <rect x="412" y="240" width="8" height="26" rx="4" fill="#5ec796"/>
+                <rect x="428" y="248" width="8" height="18" rx="4" fill="#7f9aff"/>
+                <rect x="444" y="238" width="8" height="28" rx="4" fill="#5ec796"/>
+                <rect x="332" y="286" width="136" height="28" rx="14" fill="rgba(43,82,232,0.4)"/>
+                <text x="400" y="304" text-anchor="middle" fill="#dbe5ff" font-family="DM Mono, monospace" font-size="11">API + UI CHECKS</text>
+
+                <!-- Right Output Targets -->
+                <rect x="560" y="114" width="196" height="92" rx="12" fill="rgba(22,32,58,0.92)" stroke="rgba(94,199,150,0.48)"/>
+                <text x="580" y="145" fill="#5ec796" font-family="DM Mono, monospace" font-size="11">OUTPUT A · 200 OK</text>
+                <text x="580" y="173" fill="#eef1f7" font-family="Manrope, sans-serif" font-size="17" font-weight="700">Broadcast Out</text>
+                <text x="580" y="192" fill="#98a3b8" font-family="DM Mono, monospace" font-size="10">0 DROPPED FRAMES</text>
+
+                <rect x="560" y="244" width="196" height="92" rx="12" fill="rgba(22,32,58,0.92)" stroke="rgba(94,199,150,0.48)"/>
+                <text x="580" y="275" fill="#5ec796" font-family="DM Mono, monospace" font-size="11">OUTPUT B · SYNC</text>
+                <text x="580" y="303" fill="#eef1f7" font-family="Manrope, sans-serif" font-size="17" font-weight="700">Cloud Target</text>
+                <text x="580" y="322" fill="#98a3b8" font-family="DM Mono, monospace" font-size="10">STATE VERIFIED</text>
+
+                <!-- Connectors -->
+                <path d="M240 129 C272 129, 272 174, 304 174" stroke="#7f9aff" stroke-width="2" stroke-dasharray="5 5"/>
+                <path d="M240 225 L304 225" stroke="#7f9aff" stroke-width="2.4"/>
+                <path d="M240 321 C272 321, 272 276, 304 276" stroke="#7f9aff" stroke-width="2" stroke-dasharray="5 5"/>
+                <path d="M496 196 C528 196, 528 160, 560 160" stroke="#5ec796" stroke-width="2.4"/>
+                <path d="M496 254 C528 254, 528 290, 560 290" stroke="#5ec796" stroke-width="2.4"/>
+
+                <!-- Bottom status strip -->
+                <line x1="44" y1="398" x2="756" y2="398" stroke="rgba(255,255,255,0.08)"/>
+                <text x="44" y="422" fill="#98a3b8" font-family="DM Mono, monospace" font-size="11">WORKFLOW VALIDATION · CONTRACT ASSERTIONS · REGRESSION SUITE</text>
+              </svg>
             </div>
             <div class="showcase-body">
               <div class="showcase-meta">
                 <span class="mono">PROFESSIONAL QA</span>
                 <span class="pill">Streaming</span>
               </div>
-              <h3>LiveU Nexus</h3>
-              <p>Validation of streaming product workflows, functional behavior, API checks, and overall product quality.</p>
+              <h3>Broadcast Streaming &amp; Routing Platform</h3>
+              <p>Validation of live streaming input/output workflows, functional behavior, REST API checks, and overall release quality.</p>
               <div class="tag-list">
                 <span class="tag">Functional QA</span>
                 <span class="tag">Regression</span>
                 <span class="tag">API Testing</span>
               </div>
               <div class="showcase-actions">
-                <button class="text-link showcase-details-btn" type="button" data-open-project="liveu-nexus">
+                <button class="text-link showcase-details-btn" type="button" data-open-project="streaming-routing-qa">
                   Case Study <span aria-hidden="true">→</span>
                 </button>
               </div>
             </div>
           </article>
 
-          <!-- Project 2: LiveU Matrix -->
-          <article class="showcase-card tilt-card reveal-scale" data-project-card data-category="professional" data-project="liveu-matrix" data-cursor="VIEW">
-            <div class="showcase-visual visual-matrix has-image">
-              <picture>
-                <source srcset="assets/images/liveu-matrix.webp" type="image/webp">
-                <img class="showcase-image" src="assets/images/liveu-matrix.jpg" alt="LiveU Matrix IP cloud video management and distribution solution" width="1024" height="537" loading="lazy" decoding="async">
-              </picture>
+          <!-- Project 2: Cloud Video Contribution Platform -->
+          <article class="showcase-card tilt-card reveal-scale" data-project-card data-category="professional" data-project="cloud-video-platform" data-cursor="VIEW">
+            <div class="showcase-visual visual-diagram visual-cloud-video" aria-hidden="true">
+              <svg class="diagram-svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="grid-cloud" width="32" height="32" patternUnits="userSpaceOnUse">
+                    <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(127,154,255,0.08)" stroke-width="1"/>
+                  </pattern>
+                  <linearGradient id="glow-cloud" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#0a1636"/>
+                    <stop offset="55%" stop-color="#0f214f"/>
+                    <stop offset="100%" stop-color="#08122b"/>
+                  </linearGradient>
+                </defs>
+                <rect width="800" height="450" fill="url(#glow-cloud)"/>
+                <rect width="800" height="450" fill="url(#grid-cloud)"/>
+                <circle cx="400" cy="225" r="210" fill="rgba(43,82,232,0.14)"/>
+
+                <text x="44" y="45" fill="#98a3b8" font-family="DM Mono, monospace" font-size="13" letter-spacing="1.6">CLOUD VIDEO // DISTRIBUTION QA</text>
+                <rect x="614" y="25" width="150" height="28" rx="14" fill="rgba(127,154,255,0.16)" stroke="rgba(127,154,255,0.45)"/>
+                <circle cx="634" cy="39" r="4" fill="#7f9aff"/>
+                <text x="698" y="43" text-anchor="middle" fill="#c7d5ff" font-family="DM Mono, monospace" font-size="11" font-weight="600">MULTI-NODE</text>
+
+                <!-- Central Cloud Topology -->
+                <circle cx="400" cy="222" r="144" stroke="rgba(127,154,255,0.22)" stroke-dasharray="6 6"/>
+                <circle cx="400" cy="222" r="94" stroke="rgba(94,199,150,0.34)" stroke-width="1.4"/>
+                <circle cx="400" cy="222" r="52" fill="#1b3370" stroke="#7f9aff" stroke-width="2"/>
+                <text x="400" y="218" text-anchor="middle" fill="#ffffff" font-family="Manrope, sans-serif" font-size="17" font-weight="800">CLOUD</text>
+                <text x="400" y="238" text-anchor="middle" fill="#9db2ff" font-family="DM Mono, monospace" font-size="11">CONTRIBUTION</text>
+
+                <!-- Left Nodes -->
+                <rect x="44" y="106" width="194" height="72" rx="12" fill="rgba(18,35,82,0.94)" stroke="rgba(127,154,255,0.35)"/>
+                <text x="64" y="133" fill="#5ec796" font-family="DM Mono, monospace" font-size="11">SOURCE NODE</text>
+                <text x="64" y="159" fill="#eef1f7" font-family="Manrope, sans-serif" font-size="16" font-weight="700">Live Contribution</text>
+
+                <rect x="44" y="266" width="194" height="72" rx="12" fill="rgba(18,35,82,0.94)" stroke="rgba(127,154,255,0.35)"/>
+                <text x="64" y="293" fill="#7f9aff" font-family="DM Mono, monospace" font-size="11">TELEMETRY</text>
+                <text x="64" y="319" fill="#eef1f7" font-family="Manrope, sans-serif" font-size="16" font-weight="700">Stream Health</text>
+
+                <!-- Right Nodes -->
+                <rect x="562" y="106" width="194" height="72" rx="12" fill="rgba(18,35,82,0.94)" stroke="rgba(94,199,150,0.4)"/>
+                <text x="582" y="133" fill="#5ec796" font-family="DM Mono, monospace" font-size="11">CHANNEL A</text>
+                <text x="582" y="159" fill="#eef1f7" font-family="Manrope, sans-serif" font-size="16" font-weight="700">Partner Feed</text>
+
+                <rect x="562" y="266" width="194" height="72" rx="12" fill="rgba(18,35,82,0.94)" stroke="rgba(94,199,150,0.4)"/>
+                <text x="582" y="293" fill="#5ec796" font-family="DM Mono, monospace" font-size="11">CHANNEL B</text>
+                <text x="582" y="319" fill="#eef1f7" font-family="Manrope, sans-serif" font-size="16" font-weight="700">Multi-Destination</text>
+
+                <!-- Connecting Lines -->
+                <line x1="238" y1="142" x2="352" y2="202" stroke="#7f9aff" stroke-width="2"/>
+                <line x1="238" y1="302" x2="352" y2="242" stroke="#7f9aff" stroke-width="2"/>
+                <line x1="448" y1="202" x2="562" y2="142" stroke="#5ec796" stroke-width="2"/>
+                <line x1="448" y1="242" x2="562" y2="302" stroke="#5ec796" stroke-width="2"/>
+
+                <line x1="44" y1="398" x2="756" y2="398" stroke="rgba(255,255,255,0.08)"/>
+                <text x="44" y="422" fill="#98a3b8" font-family="DM Mono, monospace" font-size="11">REGRESSION COVERAGE · STREAM STABILITY · RELEASE READINESS</text>
+              </svg>
             </div>
             <div class="showcase-body">
               <div class="showcase-meta">
                 <span class="mono">PRODUCT TESTING</span>
                 <span class="pill">Platform</span>
               </div>
-              <h3>LiveU Matrix</h3>
-              <p>Testing workflows and platform functionality for a professional streaming and video contribution platform.</p>
+              <h3>Cloud Video Contribution Platform</h3>
+              <p>Testing workflows and platform functionality for a professional cloud streaming and multi-destination video contribution platform.</p>
               <div class="tag-list">
                 <span class="tag">Product Testing</span>
                 <span class="tag">Functional QA</span>
                 <span class="tag">Regression</span>
               </div>
               <div class="showcase-actions">
-                <button class="text-link showcase-details-btn" type="button" data-open-project="liveu-matrix">
+                <button class="text-link showcase-details-btn" type="button" data-open-project="cloud-video-platform">
                   Case Study <span aria-hidden="true">→</span>
                 </button>
               </div>
             </div>
           </article>
 
-          <!-- Project 3: Corona FieldIQ -->
-          <article class="showcase-card tilt-card reveal-scale" data-project-card data-category="professional" data-project="corona-fieldiq" data-cursor="VIEW">
-            <div class="showcase-visual visual-fieldiq has-image">
-              <picture>
-                <source srcset="assets/images/corona-fieldiq.webp" type="image/webp">
-                <img class="showcase-image" src="assets/images/corona-fieldiq.jpg" alt="Corona FieldIQ field sales management web and mobile platform" width="1024" height="576" loading="lazy" decoding="async">
-              </picture>
+          <!-- Project 3: Field Operations & Mobile Workflow App -->
+          <article class="showcase-card tilt-card reveal-scale" data-project-card data-category="professional" data-project="field-operations-app" data-cursor="VIEW">
+            <div class="showcase-visual visual-diagram visual-field-ops" aria-hidden="true">
+              <svg class="diagram-svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="grid-field" width="32" height="32" patternUnits="userSpaceOnUse">
+                    <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(127,154,255,0.08)" stroke-width="1"/>
+                  </pattern>
+                  <linearGradient id="glow-field" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#091229"/>
+                    <stop offset="55%" stop-color="#111f40"/>
+                    <stop offset="100%" stop-color="#081022"/>
+                  </linearGradient>
+                </defs>
+                <rect width="800" height="450" fill="url(#glow-field)"/>
+                <rect width="800" height="450" fill="url(#grid-field)"/>
+                <circle cx="640" cy="320" r="190" fill="rgba(127,154,255,0.16)"/>
+
+                <text x="44" y="45" fill="#98a3b8" font-family="DM Mono, monospace" font-size="13" letter-spacing="1.6">FIELD OPS // MOBILE + REST API QA</text>
+                <rect x="614" y="25" width="150" height="28" rx="14" fill="rgba(94,199,150,0.14)" stroke="rgba(94,199,150,0.45)"/>
+                <circle cx="634" cy="39" r="4" fill="#5ec796"/>
+                <text x="698" y="43" text-anchor="middle" fill="#5ec796" font-family="DM Mono, monospace" font-size="11" font-weight="600">MOBILE · API</text>
+
+                <!-- Mobile App Mockup -->
+                <rect x="56" y="88" width="174" height="280" rx="24" fill="#132145" stroke="#7f9aff" stroke-width="1.8"/>
+                <rect x="114" y="102" width="58" height="6" rx="3" fill="rgba(255,255,255,0.22)"/>
+                <rect x="74" y="126" width="138" height="62" rx="10" fill="#1b2e5e"/>
+                <text x="88" y="149" fill="#5ec796" font-family="DM Mono, monospace" font-size="10">MOBILE CLIENT</text>
+                <text x="88" y="172" fill="#ffffff" font-family="Manrope, sans-serif" font-size="15" font-weight="700">Field Check-In</text>
+                <rect x="74" y="202" width="138" height="40" rx="8" fill="rgba(255,255,255,0.06)"/>
+                <rect x="86" y="217" width="84" height="8" rx="4" fill="rgba(152,163,184,0.45)"/>
+                <rect x="74" y="252" width="138" height="40" rx="8" fill="rgba(255,255,255,0.06)"/>
+                <rect x="86" y="267" width="102" height="8" rx="4" fill="rgba(152,163,184,0.35)"/>
+                <rect x="74" y="308" width="138" height="38" rx="19" fill="#2b52e8"/>
+                <text x="143" y="331" text-anchor="middle" fill="#ffffff" font-family="DM Mono, monospace" font-size="11" font-weight="600">SYNC VISIT</text>
+
+                <!-- Center API Contract Card -->
+                <rect x="292" y="138" width="216" height="176" rx="16" fill="#142347" stroke="rgba(94,199,150,0.52)" stroke-width="1.6"/>
+                <text x="400" y="172" text-anchor="middle" fill="#5ec796" font-family="DM Mono, monospace" font-size="11">POSTMAN // REST</text>
+                <text x="400" y="204" text-anchor="middle" fill="#ffffff" font-family="Manrope, sans-serif" font-size="20" font-weight="800">API Contract</text>
+                <rect x="318" y="222" width="164" height="24" rx="6" fill="rgba(94,199,150,0.12)"/>
+                <text x="400" y="238" text-anchor="middle" fill="#9de5c1" font-family="DM Mono, monospace" font-size="11">POST /sync · 200 OK</text>
+                <text x="400" y="268" text-anchor="middle" fill="#98a3b8" font-family="DM Mono, monospace" font-size="11">JSON Schema Valid</text>
+                <text x="400" y="290" text-anchor="middle" fill="#7f9aff" font-family="DM Mono, monospace" font-size="11">4xx Guard Verified</text>
+
+                <!-- Right Web Portal Card -->
+                <rect x="568" y="112" width="188" height="228" rx="16" fill="#132145" stroke="rgba(255,255,255,0.18)"/>
+                <rect x="586" y="134" width="152" height="18" rx="5" fill="rgba(255,255,255,0.1)"/>
+                <text x="588" y="182" fill="#9db2ff" font-family="DM Mono, monospace" font-size="10">WEB PORTAL</text>
+                <text x="588" y="206" fill="#ffffff" font-family="Manrope, sans-serif" font-size="16" font-weight="700">Business Rules</text>
+                <rect x="588" y="226" width="136" height="12" rx="6" fill="rgba(94,199,150,0.42)"/>
+                <rect x="588" y="250" width="108" height="12" rx="6" fill="rgba(127,154,255,0.42)"/>
+                <rect x="588" y="274" width="124" height="12" rx="6" fill="rgba(255,255,255,0.18)"/>
+                <rect x="588" y="302" width="96" height="18" rx="9" fill="rgba(94,199,150,0.18)"/>
+                <text x="636" y="315" text-anchor="middle" fill="#5ec796" font-family="DM Mono, monospace" font-size="10">SYNCED</text>
+
+                <path d="M230 226 L292 226" stroke="#7f9aff" stroke-width="2.2" stroke-dasharray="5 5"/>
+                <path d="M508 226 L568 226" stroke="#5ec796" stroke-width="2.2"/>
+
+                <line x1="44" y1="398" x2="756" y2="398" stroke="rgba(255,255,255,0.08)"/>
+                <text x="44" y="422" fill="#98a3b8" font-family="DM Mono, monospace" font-size="11">MOBILE FLOWS · PAYLOAD VALIDATION · BOUNDARY TESTING</text>
+              </svg>
             </div>
             <div class="showcase-body">
               <div class="showcase-meta">
                 <span class="mono">BUSINESS APP QA</span>
                 <span class="pill">Mobile</span>
               </div>
-              <h3>Corona FieldIQ</h3>
+              <h3>Field Operations &amp; Mobile Workflow App</h3>
               <p>Validating business application workflows, mobile functionality, field operations, and REST API behavior.</p>
               <div class="tag-list">
                 <span class="tag">Mobile Testing</span>
@@ -512,7 +692,7 @@
                 <span class="tag">Postman</span>
               </div>
               <div class="showcase-actions">
-                <button class="text-link showcase-details-btn" type="button" data-open-project="corona-fieldiq">
+                <button class="text-link showcase-details-btn" type="button" data-open-project="field-operations-app">
                   Case Study <span aria-hidden="true">→</span>
                 </button>
               </div>
@@ -550,7 +730,201 @@
             </div>
           </article>
 
-          <!-- Project 5: Automation Testing Playground -->
+          <!-- Project 5: Qualia -->
+          <article class="showcase-card tilt-card reveal-scale" data-project-card data-category="personal" data-project="qualia" data-cursor="VIEW">
+            <div class="showcase-visual visual-diagram visual-qualia" aria-hidden="true">
+              <svg class="diagram-svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="grid-qualia" width="32" height="32" patternUnits="userSpaceOnUse">
+                    <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(127,154,255,0.08)" stroke-width="1"/>
+                  </pattern>
+                  <linearGradient id="glow-qualia" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#0d1226"/>
+                    <stop offset="55%" stop-color="#141c3d"/>
+                    <stop offset="100%" stop-color="#0a0e1d"/>
+                  </linearGradient>
+                </defs>
+                <rect width="800" height="450" fill="url(#glow-qualia)"/>
+                <rect width="800" height="450" fill="url(#grid-qualia)"/>
+                <circle cx="210" cy="140" r="190" fill="rgba(91,108,250,0.20)"/>
+                <circle cx="640" cy="340" r="160" fill="rgba(94,199,150,0.10)"/>
+
+                <!-- Header -->
+                <rect x="44" y="26" width="28" height="28" rx="8" fill="#5b6cfa"/>
+                <text x="58" y="45" text-anchor="middle" fill="#ffffff" font-family="Manrope, sans-serif" font-size="16" font-weight="800">Q</text>
+                <text x="84" y="45" fill="#eef1f7" font-family="Manrope, sans-serif" font-size="16" font-weight="800">Qualia</text>
+                <text x="150" y="45" fill="#98a3b8" font-family="DM Mono, monospace" font-size="12">// AI BUG PIPELINE</text>
+                <rect x="606" y="25" width="150" height="28" rx="14" fill="rgba(91,108,250,0.18)" stroke="rgba(127,154,255,0.45)"/>
+                <circle cx="626" cy="39" r="4" fill="#5ec796"/>
+                <text x="692" y="43" text-anchor="middle" fill="#dbe5ff" font-family="DM Mono, monospace" font-size="11" font-weight="600">0.4s AI TRIAGE</text>
+
+                <!-- Left: Screenshot Input Card -->
+                <rect x="44" y="88" width="290" height="278" rx="16" fill="rgba(19,28,58,0.92)" stroke="rgba(127,154,255,0.38)"/>
+                <text x="66" y="118" fill="#9db2ff" font-family="DM Mono, monospace" font-size="11">01 // CAPTURE &amp; UPLOAD</text>
+                <rect x="66" y="134" width="246" height="148" rx="10" fill="#0f1733" stroke="rgba(255,255,255,0.12)"/>
+                <circle cx="84" cy="150" r="4" fill="#ef4444"/>
+                <circle cx="98" cy="150" r="4" fill="#f59e0b"/>
+                <circle cx="112" cy="150" r="4" fill="#5ec796"/>
+                <rect x="86" y="172" width="206" height="14" rx="5" fill="rgba(255,255,255,0.12)"/>
+                <rect x="86" y="198" width="142" height="12" rx="5" fill="rgba(127,154,255,0.38)"/>
+                <rect x="86" y="222" width="184" height="40" rx="8" fill="rgba(239,68,68,0.14)" stroke="rgba(239,68,68,0.45)"/>
+                <text x="178" y="246" text-anchor="middle" fill="#fca5a5" font-family="DM Mono, monospace" font-size="11">OAuth Screen Failure</text>
+                <rect x="66" y="302" width="112" height="42" rx="10" fill="rgba(91,108,250,0.22)" stroke="rgba(91,108,250,0.45)"/>
+                <text x="122" y="327" text-anchor="middle" fill="#dbe5ff" font-family="DM Mono, monospace" font-size="11">SCREENSHOT</text>
+                <rect x="190" y="302" width="122" height="42" rx="10" fill="rgba(94,199,150,0.14)" stroke="rgba(94,199,150,0.4)"/>
+                <text x="251" y="327" text-anchor="middle" fill="#9de5c1" font-family="DM Mono, monospace" font-size="11">NOTES + ENV</text>
+
+                <!-- Arrow -->
+                <path d="M334 227 L384 227" stroke="#7f9aff" stroke-width="2.4" stroke-dasharray="5 4"/>
+                <circle cx="384" cy="227" r="4" fill="#5ec796"/>
+
+                <!-- Right: AI Structured Ticket Card -->
+                <rect x="392" y="88" width="364" height="278" rx="16" fill="rgba(19,28,58,0.95)" stroke="rgba(94,199,150,0.45)" stroke-width="1.5"/>
+                <rect x="414" y="108" width="84" height="22" rx="11" fill="rgba(239,68,68,0.18)" stroke="rgba(239,68,68,0.45)"/>
+                <text x="456" y="123" text-anchor="middle" fill="#fca5a5" font-family="DM Mono, monospace" font-size="10" font-weight="700">CRITICAL</text>
+                <text x="512" y="123" fill="#98a3b8" font-family="DM Mono, monospace" font-size="11">AI ORCHESTRATED</text>
+
+                <text x="414" y="158" fill="#ffffff" font-family="Manrope, sans-serif" font-size="17" font-weight="800">Structured Bug Ticket</text>
+                <text x="414" y="184" fill="#9db2ff" font-family="DM Mono, monospace" font-size="11">ROOT CAUSE SUMMARY</text>
+                <rect x="414" y="196" width="320" height="10" rx="5" fill="rgba(255,255,255,0.18)"/>
+                <rect x="414" y="214" width="268" height="10" rx="5" fill="rgba(255,255,255,0.12)"/>
+
+                <text x="414" y="250" fill="#5ec796" font-family="DM Mono, monospace" font-size="11">REPRODUCTION STEPS</text>
+                <text x="414" y="272" fill="#dbe5ff" font-family="Manrope, sans-serif" font-size="12">1. Open mobile login screen</text>
+                <text x="414" y="292" fill="#dbe5ff" font-family="Manrope, sans-serif" font-size="12">2. Trigger OAuth flow &amp; capture trace</text>
+                <text x="414" y="312" fill="#dbe5ff" font-family="Manrope, sans-serif" font-size="12">3. Push directly to Dual-Role Kanban</text>
+
+                <rect x="414" y="328" width="128" height="24" rx="12" fill="rgba(91,108,250,0.28)"/>
+                <text x="478" y="344" text-anchor="middle" fill="#dbe5ff" font-family="DM Mono, monospace" font-size="10">READY FOR SPRINT</text>
+                <rect x="552" y="328" width="142" height="24" rx="12" fill="rgba(94,199,150,0.18)"/>
+                <text x="623" y="344" text-anchor="middle" fill="#9de5c1" font-family="DM Mono, monospace" font-size="10">REGRESSION LINKED</text>
+
+                <line x1="44" y1="398" x2="756" y2="398" stroke="rgba(255,255,255,0.08)"/>
+                <text x="44" y="422" fill="#98a3b8" font-family="DM Mono, monospace" font-size="11">AI BUG ORCHESTRATOR · DUAL-ROLE KANBAN · REGRESSION CATALOG</text>
+              </svg>
+            </div>
+            <div class="showcase-body">
+              <div class="showcase-meta">
+                <span class="mono">PERSONAL PROJECT</span>
+                <span class="pill">AI + QA SaaS</span>
+              </div>
+              <h3>Qualia</h3>
+              <p>An AI-driven QA &amp; bug tracking pipeline that converts visual screenshots into structured reproduction steps, dual-role sprint boards, and regression catalogs.</p>
+              <div class="tag-list">
+                <span class="tag">AI Bug Triage</span>
+                <span class="tag">QA Workspace</span>
+                <span class="tag">Vercel</span>
+              </div>
+              <div class="showcase-actions">
+                <a class="text-link muted-link" href="https://qualia-stage.vercel.app/" target="_blank" rel="noopener noreferrer">
+                  Live Site <span aria-hidden="true">↗</span>
+                </a>
+                <button class="text-link showcase-details-btn" type="button" data-open-project="qualia">
+                  Case Study <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: Zip Connect: Parallel Minds -->
+          <article class="showcase-card tilt-card reveal-scale" data-project-card data-category="personal" data-project="zip-connect" data-cursor="VIEW">
+            <div class="showcase-visual visual-diagram visual-zip-connect" aria-hidden="true">
+              <svg class="diagram-svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="grid-zip" width="32" height="32" patternUnits="userSpaceOnUse">
+                    <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(167,139,250,0.09)" stroke-width="1"/>
+                  </pattern>
+                  <linearGradient id="glow-zip" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#11102a"/>
+                    <stop offset="55%" stop-color="#191642"/>
+                    <stop offset="100%" stop-color="#0b0b1e"/>
+                  </linearGradient>
+                </defs>
+                <rect width="800" height="450" fill="url(#glow-zip)"/>
+                <rect width="800" height="450" fill="url(#grid-zip)"/>
+                <circle cx="580" cy="140" r="190" fill="rgba(139,92,246,0.22)"/>
+                <circle cx="200" cy="340" r="160" fill="rgba(43,82,232,0.16)"/>
+
+                <!-- Header -->
+                <rect x="44" y="25" width="30" height="30" rx="9" fill="#7c3aed"/>
+                <circle cx="59" cy="40" r="8" stroke="#ffffff" stroke-width="2.2"/>
+                <circle cx="59" cy="40" r="2.6" fill="#ffffff"/>
+                <text x="86" y="45" fill="#eef1f7" font-family="Manrope, sans-serif" font-size="16" font-weight="800">Zip Connect</text>
+                <text x="190" y="45" fill="#a78bfa" font-family="DM Mono, monospace" font-size="12">// PARALLEL MINDS</text>
+                <rect x="596" y="25" width="160" height="28" rx="14" fill="rgba(139,92,246,0.2)" stroke="rgba(167,139,250,0.45)"/>
+                <circle cx="616" cy="39" r="4" fill="#5ec796"/>
+                <text x="688" y="43" text-anchor="middle" fill="#e9d5ff" font-family="DM Mono, monospace" font-size="11" font-weight="600">LOGIC · PUZZLE</text>
+
+                <!-- Left: Mode & Level Selector Card -->
+                <rect x="44" y="88" width="276" height="278" rx="18" fill="rgba(21,20,52,0.92)" stroke="rgba(167,139,250,0.38)"/>
+                <text x="68" y="120" fill="#c4b5fd" font-family="DM Mono, monospace" font-size="11">MODES // PROGRESSION</text>
+                <rect x="68" y="138" width="228" height="58" rx="12" fill="rgba(91,108,250,0.22)" stroke="#7f9aff"/>
+                <text x="86" y="162" fill="#ffffff" font-family="Manrope, sans-serif" font-size="15" font-weight="800">Classic Mode</text>
+                <text x="86" y="182" fill="#c7d5ff" font-family="DM Mono, monospace" font-size="10">CONNECT ALL PAIRS · LVL 1+</text>
+
+                <rect x="68" y="210" width="228" height="58" rx="12" fill="rgba(124,58,237,0.24)" stroke="#a78bfa"/>
+                <text x="86" y="234" fill="#ffffff" font-family="Manrope, sans-serif" font-size="15" font-weight="800">Parallel Minds</text>
+                <text x="86" y="254" fill="#e9d5ff" font-family="DM Mono, monospace" font-size="10">POINT-SYMMETRIC · LVL 5+</text>
+
+                <rect x="68" y="286" width="44" height="44" rx="10" fill="rgba(127,154,255,0.22)" stroke="rgba(127,154,255,0.45)"/>
+                <text x="90" y="313" text-anchor="middle" fill="#ffffff" font-family="Manrope, sans-serif" font-size="15" font-weight="700">1</text>
+                <rect x="122" y="286" width="44" height="44" rx="10" fill="rgba(127,154,255,0.22)" stroke="rgba(127,154,255,0.45)"/>
+                <text x="144" y="313" text-anchor="middle" fill="#ffffff" font-family="Manrope, sans-serif" font-size="15" font-weight="700">2</text>
+                <rect x="176" y="286" width="44" height="44" rx="10" fill="rgba(127,154,255,0.22)" stroke="rgba(127,154,255,0.45)"/>
+                <text x="198" y="313" text-anchor="middle" fill="#ffffff" font-family="Manrope, sans-serif" font-size="15" font-weight="700">3</text>
+                <rect x="230" y="286" width="66" height="44" rx="10" fill="#7c3aed"/>
+                <text x="263" y="313" text-anchor="middle" fill="#ffffff" font-family="DM Mono, monospace" font-size="12" font-weight="700">LVL 5</text>
+
+                <!-- Right: Point-Symmetric Path Puzzle Board -->
+                <rect x="356" y="88" width="400" height="278" rx="18" fill="rgba(17,16,44,0.95)" stroke="rgba(167,139,250,0.42)" stroke-width="1.5"/>
+                <text x="382" y="118" fill="#5ec796" font-family="DM Mono, monospace" font-size="11">SYMMETRIC PATH VALIDATION</text>
+
+                <!-- 5x4 Grid Cells -->
+                <rect x="386" y="136" width="340" height="206" rx="12" fill="#0d0c24" stroke="rgba(255,255,255,0.1)"/>
+                <!-- Primary Path (Cobalt) -->
+                <path d="M 432 178 L 432 238 L 512 238 L 512 178 L 592 178" stroke="#7f9aff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- Mirrored Parallel Path (Mint) -->
+                <path d="M 676 300 L 676 240 L 596 240 L 596 300 L 516 300" stroke="#5ec796" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+                <!-- Endpoint Nodes -->
+                <circle cx="432" cy="178" r="14" fill="#2b52e8" stroke="#ffffff" stroke-width="2.5"/>
+                <text x="432" y="183" text-anchor="middle" fill="#ffffff" font-family="Manrope, sans-serif" font-size="12" font-weight="800">1</text>
+                <circle cx="592" cy="178" r="14" fill="#2b52e8" stroke="#ffffff" stroke-width="2.5"/>
+                <text x="592" y="183" text-anchor="middle" fill="#ffffff" font-family="Manrope, sans-serif" font-size="12" font-weight="800">2</text>
+
+                <circle cx="676" cy="300" r="14" fill="#1f6b47" stroke="#ffffff" stroke-width="2.5"/>
+                <text x="676" y="305" text-anchor="middle" fill="#ffffff" font-family="Manrope, sans-serif" font-size="12" font-weight="800">1</text>
+                <circle cx="516" cy="300" r="14" fill="#1f6b47" stroke="#ffffff" stroke-width="2.5"/>
+                <text x="516" y="305" text-anchor="middle" fill="#ffffff" font-family="Manrope, sans-serif" font-size="12" font-weight="800">2</text>
+
+                <!-- Center symmetry marker -->
+                <circle cx="556" cy="239" r="5" fill="#a78bfa"/>
+
+                <line x1="44" y1="398" x2="756" y2="398" stroke="rgba(255,255,255,0.08)"/>
+                <text x="44" y="422" fill="#98a3b8" font-family="DM Mono, monospace" font-size="11">PROCEDURAL LEVELS · COLLISION VALIDATION · TOUCH OPTIMIZED</text>
+              </svg>
+            </div>
+            <div class="showcase-body">
+              <div class="showcase-meta">
+                <span class="mono">PERSONAL PROJECT</span>
+                <span class="pill">Puzzle Game</span>
+              </div>
+              <h3>Zip Connect: Parallel Minds</h3>
+              <p>An interactive grid path-connection puzzle game featuring Classic Mode and unlockable point-symmetric Parallel Minds gameplay across procedural levels.</p>
+              <div class="tag-list">
+                <span class="tag">TypeScript</span>
+                <span class="tag">React</span>
+                <span class="tag">AI Studio</span>
+              </div>
+              <div class="showcase-actions">
+                <button class="text-link showcase-details-btn" type="button" data-open-project="zip-connect">
+                  Case Study <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 7: Automation Testing Playground -->
           <article class="showcase-card tilt-card reveal-scale" data-project-card data-category="automation" data-project="automation-playground" data-cursor="VIEW">
             <div class="showcase-visual visual-playground has-image">
               <picture>
@@ -975,18 +1349,15 @@
               </a>
               <div class="channel-row channel-email">
                 <div>
-                  <strong>Email <span class="placeholder-tag">PLACEHOLDER</span></strong>
-                  <small id="email-placeholder-text">abhishek.topiwala@example.com</small>
+                  <strong>Email</strong>
+                  <small><a id="email-placeholder-text" href="mailto:atopiwala01@gmail.com">atopiwala01@gmail.com</a></small>
                 </div>
                 <button class="copy-email-btn mono" type="button" id="copy-email-btn">Copy</button>
               </div>
             </div>
-            <p class="email-disclaimer">
-              Note: A placeholder email is shown until a direct public email address is added.
-            </p>
           </div>
 
-          <form class="contact-form-card reveal-slide-right" id="contact-form" novalidate>
+          <form class="contact-form-card reveal-slide-right" id="contact-form" action="https://formsubmit.co/atopiwala01@gmail.com" method="POST" novalidate>
             <div class="form-card-head">
               <span class="mono">DIRECT MESSAGE</span>
               <h3>Tell me what you're working on.</h3>
@@ -1018,7 +1389,7 @@
                   <span>Send Message</span>
                   <span class="arrow" aria-hidden="true">↗</span>
                 </button>
-                <span class="form-hint">Front-end preview — no backend email delivery connected yet.</span>
+                <span class="form-hint">Messages are sent directly to atopiwala01@gmail.com.</span>
               </div>
               <div class="field full">
                 <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
@@ -1051,7 +1422,6 @@
           <a href="https://www.linkedin.com/in/abhishek-topiwala-b086b9247/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
           <a href="https://github.com/AbhishekTopiwala" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
           <a href="https://qalearninghub.vercel.app/index.html" target="_blank" rel="noopener noreferrer">QA Learning Hub ↗</a>
-          <a href="https://abhishek-topiwala.vercel.app/" target="_blank" rel="noopener noreferrer">Previous Site ↗</a>
         </div>
       </div>
 
@@ -1072,6 +1442,6 @@
   <!-- GSAP + ScrollTrigger (progressive enhancement; site remains fully functional if offline) -->
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
-  <script src="assets/script.js?v=13" defer></script>
+  <script src="assets/script.js?v=18" defer></script>
 </body>
 </html>

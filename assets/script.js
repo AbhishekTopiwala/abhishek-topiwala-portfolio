@@ -511,13 +511,11 @@
      8. Selected Projects: Filters, Track Scroll & Inline Case-Study Drawer
      ========================================================================== */
   const projectData = {
-    'liveu-nexus': {
-      name: 'LiveU Nexus',
+    'streaming-routing-qa': {
+      name: 'Broadcast Streaming & Routing Platform',
       category: 'Professional Software Testing',
-      kind: 'Streaming Product · Public-Safe Overview',
-      image: 'assets/images/liveu-nexus.jpg',
-      imageAlt: 'LiveU Nexus inputs and outputs streaming routing overview',
-      overview: 'LiveU Nexus is included as part of Abhishek’s professional QA experience at IntelliMedia Networks. This public-facing overview remains intentionally high-level without exposing internal product details.',
+      kind: 'Streaming Product · Case Study',
+      overview: 'A summary of Abhishek’s professional QA experience on live streaming input/output routing products at IntelliMedia Networks, focusing on end-to-end signal workflows, regression stability, and API validation.',
       objectives: [
         'Validate expected user and streaming product workflows end to end',
         'Verify functional behavior across key scenarios and state transitions',
@@ -527,14 +525,11 @@
       approach: 'Understand the expected workflow, map priority scenarios, explore edge cases beyond the happy path, validate behavior, and communicate clear findings.',
       tools: ['Manual Testing', 'API Testing', 'Postman', 'Regression Testing']
     },
-    'liveu-matrix': {
-      name: 'LiveU Matrix',
+    'cloud-video-platform': {
+      name: 'Cloud Video Contribution Platform',
       category: 'Product Testing',
-      kind: 'Streaming & Contribution Platform · Public-Safe Overview',
-      image: 'assets/images/liveu-matrix.jpg',
-      imageAlt: 'LiveU Matrix IP cloud video management and distribution solution',
-      imageTheme: 'dark',
-      overview: 'A high-level summary of QA validation work performed for a professional streaming and video contribution platform, keeping proprietary workflows confidential.',
+      kind: 'Cloud Media Platform · Case Study',
+      overview: 'A summary of QA validation work performed for a professional cloud video contribution and distribution platform across multi-destination streaming workflows.',
       objectives: [
         'Validate core product workflows and operational readiness',
         'Verify expected behavior across updates and regression cycles',
@@ -544,14 +539,11 @@
       approach: 'Scenario-based functional verification supported by exploratory testing and disciplined regression checks.',
       tools: ['Manual Testing', 'Test Case Design', 'Regression Testing']
     },
-    'corona-fieldiq': {
-      name: 'Corona FieldIQ',
+    'field-operations-app': {
+      name: 'Field Operations & Mobile Workflow App',
       category: 'Business Application / Mobile QA',
-      kind: 'Business & Field Operations App · Public-Safe Overview',
-      image: 'assets/images/corona-fieldiq.jpg',
-      imageAlt: 'Corona FieldIQ field sales management web and mobile platform',
-      imageTheme: 'dark',
-      overview: 'A public-safe overview of QA work across business application flows, mobile functionality, field operations, and backend API behavior.',
+      kind: 'Business & Field Operations App · Case Study',
+      overview: 'An overview of QA work across enterprise field operations web and mobile workflows, business rules, and backend REST API validation.',
       objectives: [
         'Validate business rules and field-operation workflows end to end',
         'Verify mobile application responsiveness and state handling',
@@ -578,6 +570,35 @@
       approach: 'Organize QA knowledge around practical workflows — SDLC/STLC, test design, API validation, bug reporting, and automation readiness.',
       tools: ['HTML', 'CSS', 'JavaScript', 'Vercel'],
       liveUrl: 'https://qalearninghub.vercel.app/index.html'
+    },
+    'qualia': {
+      name: 'Qualia',
+      category: 'Personal Project',
+      kind: 'AI-Driven QA & Bug Tracking Platform',
+      overview: 'Qualia is an AI-driven QA and bug-tracking pipeline designed to bridge the gap between QA Engineers and Developers — translating uploaded screenshots into structured reproduction steps, severity assessments, dual-role Kanban sprint boards, and organized regression test catalogs.',
+      objectives: [
+        'Eliminate ambiguous bug reports by extracting title, root cause summary, and reproduction steps from screenshots with AI',
+        'Separate QA triage views and Developer sprint boards while keeping multi-tenant workspaces and regression catalogs unified',
+        'Support shareable public bug boards and workspace health analytics with zero manual setup overhead'
+      ],
+      responsibilities: 'Product concept, QA workflow design, interactive AI sandbox UX, workspace architecture, and deployment on Vercel.',
+      approach: 'Streamline the Capture → AI Spec Orchestration → Developer Resolution pipeline around real-world manual QA and sprint triage friction.',
+      tools: ['AI Bug Orchestrator', 'Kanban Sprint Boards', 'Regression Catalog', 'Vercel'],
+      liveUrl: 'https://qualia-stage.vercel.app/'
+    },
+    'zip-connect': {
+      name: 'Zip Connect: Parallel Minds',
+      category: 'Personal Project',
+      kind: 'Interactive Logic & Path-Puzzle Game',
+      overview: 'An interactive grid path-connection puzzle game built in Google AI Studio featuring Classic Mode and an unlockable Parallel Minds mode where point-symmetric movement challenges spatial reasoning across procedurally generated levels.',
+      objectives: [
+        'Implement deterministic path-connection and collision validation across pointer and touch inputs',
+        'Design procedural level generation supporting both Classic progression and point-symmetric Parallel Minds gameplay',
+        'Deliver a responsive, mobile-friendly UI with smooth level selection and progressive mode unlocking'
+      ],
+      responsibilities: 'Game concept, prompt-driven AI prototyping, gameplay mechanics refinement, collision & level testing.',
+      approach: 'Iterate rapidly with AI-assisted prototyping, validate edge cases in path-drawing and boundary collisions, and keep core gameplay focused and intuitive.',
+      tools: ['TypeScript', 'React', 'Procedural Levels', 'Google AI Studio']
     },
     'automation-playground': {
       name: 'Automation Testing Playground',
@@ -999,19 +1020,20 @@ Guardrail: Human QA reviews & prunes redundant cases before execution.`,
   renderLabExperiment('playwright');
 
   /* ==========================================================================
-     11. Contact Form & Placeholder Email Copy
+     11. Contact Form & Email Copy (Connected to atopiwala01@gmail.com)
      ========================================================================== */
+  const TARGET_EMAIL = 'atopiwala01@gmail.com';
+  const FORMSUBMIT_ENDPOINT = `https://formsubmit.co/ajax/${TARGET_EMAIL}`;
   const copyEmailBtn = document.querySelector('#copy-email-btn');
-  const emailPlaceholder = document.querySelector('#email-placeholder-text');
+  const emailTextEl = document.querySelector('#email-placeholder-text');
 
   copyEmailBtn?.addEventListener('click', async () => {
-    const text = emailPlaceholder?.textContent?.trim() || '';
-    if (!text) return;
+    const text = emailTextEl?.textContent?.trim() || TARGET_EMAIL;
     try {
       await navigator.clipboard.writeText(text);
-      notify('Placeholder email copied — remember to replace with your real address before publishing.');
+      notify(`Email copied: ${text}`);
     } catch {
-      notify('Placeholder email: ' + text);
+      notify(`Email: ${text}`);
     }
   });
 
@@ -1085,7 +1107,7 @@ Guardrail: Human QA reviews & prunes redundant cases before execution.`,
     });
   });
 
-  contactForm?.addEventListener('submit', (e) => {
+  contactForm?.addEventListener('submit', async (e) => {
     e.preventDefault();
     const now = Date.now();
     if (now - lastSubmitAt < 1200) return;
@@ -1107,16 +1129,59 @@ Guardrail: Human QA reviews & prunes redundant cases before execution.`,
     }
 
     lastSubmitAt = now;
-    if (submitBtn) {
-      submitBtn.disabled = true;
-      setTimeout(() => { submitBtn.disabled = false; }, 1200);
-    }
+    const payload = {
+      name: document.querySelector('#c-name')?.value.trim() || '',
+      email: document.querySelector('#c-email')?.value.trim() || '',
+      subject: document.querySelector('#c-subject')?.value.trim() || '',
+      message: document.querySelector('#c-message')?.value.trim() || '',
+      _subject: `Portfolio Inquiry: ${document.querySelector('#c-subject')?.value.trim() || 'New Message'}`,
+      _replyto: document.querySelector('#c-email')?.value.trim() || '',
+      _template: 'table'
+    };
 
-    if (formStatus) {
-      formStatus.textContent = 'Preview validated — no message was sent because a backend or email service is not connected yet. Please reach out via LinkedIn or GitHub while live email delivery is pending.';
-      formStatus.hidden = false;
+    const btnLabel = submitBtn?.querySelector('span');
+    const originalLabel = btnLabel?.textContent || 'Send Message';
+    if (submitBtn) submitBtn.disabled = true;
+    if (btnLabel) btnLabel.textContent = 'Sending...';
+
+    try {
+      const res = await fetch(FORMSUBMIT_ENDPOINT, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json'
+        },
+        body: JSON.stringify(payload)
+      });
+      const data = await res.json().catch(() => ({}));
+      const ok = res.ok && (data.success === 'true' || data.success === true || !('success' in data));
+      if (!ok) {
+        throw new Error(data.message || 'Email service returned an error.');
+      }
+
+      if (formStatus) {
+        formStatus.textContent = `Message sent! Thank you for reaching out — your note has been delivered to ${TARGET_EMAIL}.`;
+        formStatus.hidden = false;
+      }
+      notify(`Message sent to ${TARGET_EMAIL}!`);
+      contactForm.reset();
+    } catch {
+      const mailtoSubject = encodeURIComponent(payload.subject);
+      const mailtoBody = encodeURIComponent(`Name: ${payload.name}\nEmail: ${payload.email}\n\n${payload.message}`);
+      const mailtoHref = `mailto:${TARGET_EMAIL}?subject=${mailtoSubject}&body=${mailtoBody}`;
+      if (formStatus) {
+        formStatus.innerHTML = `Could not send automatically right now — <a href="${mailtoHref}" style="text-decoration:underline;font-weight:600">click here to send via your email app (${TARGET_EMAIL})</a>.`;
+        formStatus.hidden = false;
+      }
+      notify(`Opening email fallback for ${TARGET_EMAIL}.`);
+      const fallbackLink = document.createElement('a');
+      fallbackLink.href = mailtoHref;
+      document.body.appendChild(fallbackLink);
+      fallbackLink.click();
+      fallbackLink.remove();
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
+      if (btnLabel) btnLabel.textContent = originalLabel;
     }
-    notify('Form validated (preview only — no backend email service connected).');
-    contactForm.reset();
   });
 })();
